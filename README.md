@@ -1,5 +1,7 @@
 # Task Tracker CLI
 
+Project URL: https://github.com/burhan098888/task-cli
+
 Aplikasi command-line sederhana untuk mencatat tugas dengan status `todo`,
 `in-progress`, atau `done`. Aplikasi ini hanya memakai modul bawaan Node.js
 (`fs`, `path`, dan `process`) tanpa library eksternal.
